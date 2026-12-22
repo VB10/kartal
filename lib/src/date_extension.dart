@@ -134,3 +134,26 @@ final class DateLocalizationLabel {
   /// empty string.
   final String emptyLabel;
 }
+
+/// Provides calendar-day helpers on [DateTime].
+extension DateCalendarExtension on DateTime {
+  /// Returns `true` if this date falls on the same calendar day as [other].
+  bool isSameDay(DateTime other) =>
+      year == other.year && month == other.month && day == other.day;
+
+  /// Returns `true` if this date is today.
+  bool get isToday => isSameDay(DateTime.now());
+
+  /// Returns `true` if this date is yesterday.
+  bool get isYesterday =>
+      isSameDay(DateTime.now().subtract(const Duration(days: 1)));
+
+  /// Returns `true` if this date is tomorrow.
+  bool get isTomorrow => isSameDay(DateTime.now().add(const Duration(days: 1)));
+
+  /// Returns a [DateTime] at `00:00:00.000` on the same calendar day.
+  DateTime get startOfDay => DateTime(year, month, day);
+
+  /// Returns a [DateTime] at `23:59:59.999` on the same calendar day.
+  DateTime get endOfDay => DateTime(year, month, day, 23, 59, 59, 999);
+}

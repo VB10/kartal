@@ -1,11 +1,12 @@
 import 'package:example/gallery/collections_page.dart';
 import 'package:example/gallery/colors_page.dart';
 import 'package:example/gallery/formatters_page.dart';
+import 'package:example/gallery/kartal_6_page.dart';
 import 'package:example/gallery/overlay_page.dart';
 import 'package:example/gallery/responsive_page.dart';
 import 'package:example/gallery/validators_page.dart';
 import 'package:example/gallery/widgets_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:kartal/kartal.dart';
 
 void main() {
@@ -54,6 +55,11 @@ const _pages = <_GalleryPage>[
     label: 'Overlays',
     icon: Icons.layers_outlined,
     builder: OverlayPage.new,
+  ),
+  _GalleryPage(
+    label: '6.0.0',
+    icon: Icons.new_releases_outlined,
+    builder: Kartal6Page.new,
   ),
 ];
 

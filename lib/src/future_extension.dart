@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Provides convenient access to commonly used properties from [Future].
 extension FutureExtension<T> on Future<T> {
@@ -132,6 +132,18 @@ Future<T> kartalRetry<T>(
         await Future<void>.delayed(currentDelay);
       }
       if (exponentialBackoff) currentDelay *= 2;
+    }
+  }
+}
+
+/// Provides safe async execution helpers on [Future].
+extension FutureGuardExtension<T> on Future<T> {
+  /// Awaits this future and returns `null` if it completes with an error.
+  Future<T?> guard() async {
+    try {
+      return await this;
+    } on Object {
+      return null;
     }
   }
 }

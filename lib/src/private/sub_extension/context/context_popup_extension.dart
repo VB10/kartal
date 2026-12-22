@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:kartal/src/utility/popup_manager/popup_manager.dart';
 
 /// Extension methods for [BuildContext] to show/hide a loader popup.

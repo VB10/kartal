@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Extension methods for [Widget] to apply visibility and disable animations.
 extension WidgetExtension on Widget {
@@ -91,6 +91,10 @@ final class _WidgetExtension {
 
   /// Attaches a long-press [Tooltip] with the given [message].
   Widget tooltip(String message) => Tooltip(message: message, child: _widget);
+
+  /// Wraps this widget in a [SliverPadding] around a [SliverToBoxAdapter].
+  Widget sliverPadding(EdgeInsetsGeometry padding) =>
+      SliverPadding(padding: padding, sliver: sliver);
 
   /// Wraps the widget in a [Hero] with the given [tag].
   Widget hero(Object tag) => Hero(tag: tag, child: _widget);

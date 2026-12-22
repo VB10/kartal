@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:kartal/src/color_extension.dart';
 import 'package:kartal/src/private/mixin/string/string_core_mixin.dart';
 import 'package:kartal/src/private/mixin/string/string_format_mixin.dart';

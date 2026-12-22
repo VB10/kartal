@@ -362,13 +362,12 @@ void main() {
 
     test('Launch maps with right text [True]', () async {
       final response = await 'Istanbul'.ext.launchMaps(
-        callBack:
-            (
-              urlString, {
-              mode = LaunchMode.externalApplication,
-              webOnlyWindowName,
-              webViewConfiguration = const WebViewConfiguration(),
-            }) => Future.value(true),
+        callBack: (
+          urlString, {
+          mode = LaunchMode.externalApplication,
+          webOnlyWindowName,
+          webViewConfiguration = const WebViewConfiguration(),
+        }) => Future.value(true),
       );
 
       expect(response, true);

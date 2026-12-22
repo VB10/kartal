@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Http result enum
 enum HttpResult {
@@ -15,8 +15,7 @@ enum HttpResult {
   serverError,
 
   /// Unknown status code
-  unknown
-  ;
+  unknown;
 
   /// Maps an HTTP [statusCode] onto its [HttpResult] class.
   ///

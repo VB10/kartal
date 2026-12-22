@@ -47,8 +47,10 @@ Add `kartal` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  kartal: ^5.0.0
+  kartal: ^6.0.0
 ```
+
+> **Note (6.0.0):** Kartal 6.0.0+ targets [`material_ui`](https://pub.dev/packages/material_ui) (`^1.14.0`) and requires Dart `^3.13.0` / Flutter `>=3.47.0`. If your app still uses legacy `package:flutter/material.dart`, stay on `kartal: ^5.0.0`.
 
 Then run:
 

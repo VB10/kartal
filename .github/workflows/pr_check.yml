@@ -15,7 +15,7 @@ concurrency:
 
 env:
   # Pinned so a Flutter release cannot turn CI red without a commit here.
-  FLUTTER_VERSION: "3.38.1"
+  FLUTTER_VERSION: "3.50.1"
 
 jobs:
   analyze:

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Provides convenient access to commonly used properties from [BuildContext].
 extension ContextExtension on BuildContext {

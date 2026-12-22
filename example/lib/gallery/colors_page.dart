@@ -1,5 +1,5 @@
 import 'package:example/gallery/gallery_scaffold.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:kartal/kartal.dart';
 
 /// Colour toolkit playground.

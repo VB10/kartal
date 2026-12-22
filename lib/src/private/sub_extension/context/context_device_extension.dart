@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:kartal/kartal.dart';
 
 /// Extension methods for [BuildContext] to access device-related properties.
@@ -107,8 +107,7 @@ enum DeviceBreakpoint {
   expanded,
 
   /// At or above the large threshold. Defaults to `>= 900`.
-  large
-  ;
+  large;
 
   /// Whether this is the narrowest band.
   bool get isSmall => this == DeviceBreakpoint.small;

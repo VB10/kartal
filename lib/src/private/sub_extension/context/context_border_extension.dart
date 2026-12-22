@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:kartal/src/private/sub_extension/context/index.dart';
 
 /// Extension methods for [BuildContext] to create [Border] objects.

@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Extension methods for [GlobalKey] to provide convenient access to properties and methods related to rendering and scrolling of widgets.
 extension KeyExtension<T extends State> on GlobalKey<T> {
