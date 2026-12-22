@@ -15,8 +15,7 @@ enum HttpResult {
   serverError,
 
   /// Unknown status code
-  unknown
-  ;
+  unknown;
 
   /// Maps an HTTP [statusCode] onto its [HttpResult] class.
   ///

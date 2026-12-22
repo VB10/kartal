@@ -23,10 +23,11 @@ class _Kartal6PageState extends State<Kartal6Page> {
   }
 
   Future<void> _runGuard({required bool shouldFail}) async {
-    final result = await (shouldFail
-            ? Future<String>.error(Exception('Simulated failure'))
-            : Future<String>.value('Success payload'))
-        .guard();
+    final result =
+        await (shouldFail
+                ? Future<String>.error(Exception('Simulated failure'))
+                : Future<String>.value('Success payload'))
+            .guard();
     if (!mounted) return;
     setState(() {
       _guardStatus = result ?? 'Returned null safely on error';
@@ -52,11 +53,14 @@ class _Kartal6PageState extends State<Kartal6Page> {
                     labelText: 'Input',
                     border: OutlineInputBorder(),
                   ),
-                  validator: (v) => (v == null || v.trim().isEmpty) ? 'Required' : null,
+                  validator: (v) =>
+                      (v == null || v.trim().isEmpty) ? 'Required' : null,
                   onChanged: (_) => setState(() {}),
                 ),
                 const SizedBox(height: 8),
-                Text('trimmedText: "${_controller.ext.trimmedText}" | isNullOrEmpty: ${_controller.ext.isNullOrEmpty}'),
+                Text(
+                  'trimmedText: "${_controller.ext.trimmedText}" | isNullOrEmpty: ${_controller.ext.isNullOrEmpty}',
+                ),
                 const SizedBox(height: 8),
                 Wrap(
                   spacing: 8,
@@ -64,7 +68,11 @@ class _Kartal6PageState extends State<Kartal6Page> {
                     ElevatedButton(
                       onPressed: () {
                         final ok = _formKey.ext.validateAndSave();
-                        setState(() => _formStatus = ok ? 'Validated & saved!' : 'Validation failed');
+                        setState(
+                          () => _formStatus = ok
+                              ? 'Validated & saved!'
+                              : 'Validation failed',
+                        );
                       },
                       child: const Text('validateAndSave()'),
                     ),

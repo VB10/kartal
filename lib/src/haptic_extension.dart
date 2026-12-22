@@ -18,5 +18,6 @@ abstract final class KartalHaptic {
 /// Provides clipboard helpers on [String].
 extension ClipboardStringExtension on String {
   /// Copies this string to the system clipboard.
-  Future<void> copyToClipboard() => Clipboard.setData(ClipboardData(text: this));
+  Future<void> copyToClipboard() =>
+      Clipboard.setData(ClipboardData(text: this));
 }

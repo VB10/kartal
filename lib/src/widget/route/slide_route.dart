@@ -5,8 +5,7 @@ enum SlideType {
   left(offSet: Offset(1, 0)),
   bottom(offSet: Offset(0, -1)),
   top(offSet: Offset(0, 1)),
-  defaultType()
-  ;
+  defaultType();
 
   const SlideType({this.offSet});
 

@@ -145,7 +145,8 @@ extension DateCalendarExtension on DateTime {
   bool get isToday => isSameDay(DateTime.now());
 
   /// Returns `true` if this date is yesterday.
-  bool get isYesterday => isSameDay(DateTime.now().subtract(const Duration(days: 1)));
+  bool get isYesterday =>
+      isSameDay(DateTime.now().subtract(const Duration(days: 1)));
 
   /// Returns `true` if this date is tomorrow.
   bool get isTomorrow => isSameDay(DateTime.now().add(const Duration(days: 1)));

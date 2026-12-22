@@ -20,8 +20,7 @@ enum UserAgentPlatform {
   linux,
 
   /// Anything that did not match a known platform.
-  unknown
-  ;
+  unknown;
 
   /// Classifies [userAgent].
   ///

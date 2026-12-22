@@ -3,7 +3,8 @@ import 'package:flutter/widgets.dart';
 /// Provides convenient form and controller helpers on [TextEditingController].
 extension TextEditingControllerExtension on TextEditingController {
   /// The `ext` property provides access to [_TextEditingControllerExtension].
-  _TextEditingControllerExtension get ext => _TextEditingControllerExtension(this);
+  _TextEditingControllerExtension get ext =>
+      _TextEditingControllerExtension(this);
 }
 
 final class _TextEditingControllerExtension {

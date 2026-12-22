@@ -12,7 +12,10 @@ void main() {
       expect(now.isToday, isTrue);
       expect(yesterday.isYesterday, isTrue);
       expect(tomorrow.isTomorrow, isTrue);
-      expect(now.isSameDay(DateTime(now.year, now.month, now.day, 23, 59)), isTrue);
+      expect(
+        now.isSameDay(DateTime(now.year, now.month, now.day, 23, 59)),
+        isTrue,
+      );
       expect(now.isSameDay(yesterday), isFalse);
     });
 

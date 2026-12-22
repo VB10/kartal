@@ -107,8 +107,7 @@ enum DeviceBreakpoint {
   expanded,
 
   /// At or above the large threshold. Defaults to `>= 900`.
-  large
-  ;
+  large;
 
   /// Whether this is the narrowest band.
   bool get isSmall => this == DeviceBreakpoint.small;
