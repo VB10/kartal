@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Extension methods for [BuildContext] to show transient UI.
 extension OverlayExtension on BuildContext {

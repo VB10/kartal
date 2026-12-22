@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum SlideType {
   right(offSet: Offset(-1, 0)),

@@ -2,7 +2,7 @@ name: kartal
 description: Kartal is an extension package for easy to use at app development
   time. You can access more features with primitive variables(context, string
   etc.).
-version: 5.0.0
+version: 6.0.0
 issue_tracker: https://github.com/vb10/kartal/issues
 repository: https://github.com/VB10/kartal
 topics:
@@ -16,8 +16,8 @@ screenshots:
     path: github/screen/kartal.jpeg
 
 environment:
-  sdk: ">=3.10.0 <4.0.0"
-  flutter: ">=3.38.1"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 platforms:
   android:
@@ -37,6 +37,7 @@ dependencies:
   html: ^0.15.6
   logger: ^2.7.0
   mask_text_input_formatter: ^2.9.0
+  material_ui: ^1.14.0
   mime: ^2.0.0
   package_info_plus: ^10.2.1
   share_plus: ^13.3.0

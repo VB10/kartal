@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Extension methods for [Image] to apply rotation animations.
 extension ImageRotateExtension on Image {

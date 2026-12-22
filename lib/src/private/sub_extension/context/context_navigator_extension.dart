@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:kartal/src/widget/route/slide_route.dart';
 
 /// Extension methods for [BuildContext] to navigate between routes.

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:kartal/src/private/sub_extension/context/index.dart';
 
 /// Contains extension methods on the [BuildContext] class to simplify the creation of
